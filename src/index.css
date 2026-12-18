@@ -235,3 +235,4 @@ main{background:linear-gradient(180deg,#fff8ef 0%,#f7e5d2 18%,#f2d5bb 36%,#fff8e
 }
 
 .main-name,.forever-copy h3{font-family:"Pinyon Script","Great Vibes",cursive!important}
+.main-name,.forever-copy h3{font-family:"Bodoni Moda",serif!important;font-style:italic;font-weight:600!important;letter-spacing:0!important}.main-name::first-letter,.forever-copy h3::first-letter{font-size:1.3em;font-weight:700}
