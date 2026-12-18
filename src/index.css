@@ -241,3 +241,6 @@ main{background:linear-gradient(180deg,#fff8ef 0%,#f7e5d2 18%,#f2d5bb 36%,#fff8e
 .main-couple .main-name,.intro-center .couple-script,.forever-copy h3,.forever-copy h3 *{font-family:var(--serif),"Cormorant Garamond",serif!important;font-style:normal!important;font-weight:700!important;letter-spacing:.01em!important;font-variant:normal!important;font-feature-settings:"swsh" 0,"salt" 0,"calt" 0!important;text-transform:none!important}
 .main-couple .main-name::first-letter,.intro-center .couple-script::first-letter,.forever-copy h3::first-letter{font-size:1em!important}
 .main-couple .main-name{font-size:.9em!important}
+.main-couple .main-name,.intro-center .couple-script,.forever-copy h3,.forever-copy h3 *{font-family:"Cormorant Garamond",serif!important;font-weight:700!important;letter-spacing:.03em!important;-webkit-text-stroke:0!important}
+.main-couple .main-name{font-size:1.05em!important;color:#4a1531!important;text-shadow:none!important}
+.intro-center .couple-script{color:#fff6d6!important;-webkit-text-stroke:0!important;text-shadow:0 0 3px #2b0a00,0 2px 4px #2b0a00,0 0 14px rgba(43,10,0,.95),0 0 28px rgba(43,10,0,.8)!important}
